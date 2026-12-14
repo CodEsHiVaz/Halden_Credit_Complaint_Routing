@@ -1,0 +1,14 @@
+artifact_uri: file:///content/mlruns/413534587872656440/03604833c4264a06923037735d20c8f8/artifacts
+end_time: 1797229297426
+entry_point_name: ''
+experiment_id: '413534587872656440'
+lifecycle_stage: active
+run_id: 03604833c4264a06923037735d20c8f8
+run_name: b1_unigrams_only
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797229297353
+status: 3
+tags: []
+user_id: root

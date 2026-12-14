@@ -1,0 +1,9 @@
+artifact_location: file:///content/mlruns/413534587872656440
+creation_time: 1797228838164
+effective_trace_archival_retention: null
+experiment_id: '413534587872656440'
+last_update_time: 1797228838164
+lifecycle_stage: active
+name: halden_classical_router
+trace_location: null
+workspace: default

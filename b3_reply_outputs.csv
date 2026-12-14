@@ -1,0 +1,201 @@
+complaint_id,assigned_desk,raw_reply_output
+8004366,Vehicle loan,"{
+  ""desk"": ""Vehicle loan"",
+  ""reply"": ""We sincerely apologize for the distress caused by the misleading information and the errors in your payment processing. We are escalating this matter to our senior team for an immediate and thorough investigation into both the insurance fee and your account status."",
+  ""needs_human"": true
+}"
+8443765,Cards,"{
+  ""desk"": ""Cards"",
+  ""reply"": ""We sincerely apologize for the frustration caused by the ongoing dispute and the concerns regarding the documentation. We have escalated your case to our senior review team to investigate the alleged alterations and ensure your evidence is properly considered."",
+  ""needs_human"": true
+}"
+8343064,Debt collection,"{
+  ""desk"": ""Debt collection"",
+  ""reply"": ""We have received your formal complaint regarding the alleged debt collection practices and are taking it seriously. Our team is currently reviewing the details to ensure compliance with all applicable regulations, and we will follow up with you shortly."",
+  ""needs_human"": true
+}"
+7771009,Other lending,"{
+  ""desk"": ""Other lending"",
+  ""reply"": ""We sincerely apologize for the frustration caused by the delayed funds and the concerning request for your login credentials. Please be assured that our legitimate support team will never ask for your password, and we are escalating this matter for immediate investigation."",
+  ""needs_human"": true
+}"
+8379214,Mortgage,"{
+  ""desk"": ""Mortgage"",
+  ""reply"": ""We sincerely apologize for the distress caused by this situation and acknowledge the severity of your claims regarding the wrongful foreclosure. Our specialized mortgage team is currently reviewing your complaint and the attached documentation to determine the appropriate next steps."",
+  ""needs_human"": true
+}"
+8273406,Mortgage,"{
+  ""desk"": ""Mortgage"",
+  ""reply"": ""We sincerely apologize for the distress caused by the disputed charges and foreclosure notice on your mortgage account. We have escalated your case to our senior mortgage specialists who will review the tax exemption documentation and account history immediately."",
+  ""needs_human"": true
+}"
+7724473,Other lending,"{
+  ""desk"": ""Other lending"",
+  ""reply"": ""We sincerely apologize for the distress caused by the repayment difficulties and the misunderstanding regarding your partial payment arrangement. We are escalating your case to our specialist team who will review your account and contact you with a tailored solution."",
+  ""needs_human"": true
+}"
+7637322,Bank and transfers,"{
+  ""desk"": ""Bank and transfers"",
+  ""reply"": ""We sincerely apologize for the distress caused by these serious allegations regarding your accounts and the recent correspondence. Our team is urgently reviewing the details you provided to determine the appropriate next steps for your case."",
+  ""needs_human"": true
+}"
+7879445,Credit reporting,"{
+  ""desk"": ""Credit reporting"",
+  ""reply"": ""We sincerely apologize for the distress caused by this unauthorized account and have immediately escalated your report to our fraud investigation team. We will contact you within 24 hours to guide you through the necessary dispute process with the credit bureaus."",
+  ""needs_human"": true
+}"
+8321562,Cards,"{
+  ""desk"": ""Cards"",
+  ""reply"": ""We sincerely apologize for the frustration caused by the discrepancy between your payment status and card availability. Our team is reviewing your account to understand why the card remains declined despite the applied payment, and we will contact you with an update shortly."",
+  ""needs_human"": true
+}"
+8452967,Credit reporting,"{
+  ""desk"": ""Credit reporting"",
+  ""reply"": ""We sincerely apologize for the distress caused by the inaccurate reporting of your loan account. Our team is currently reviewing the details you provided to ensure the credit bureaus reflect the correct closure status and balance."",
+  ""needs_human"": true
+}"
+7806201,Vehicle loan,"{
+  ""desk"": ""Vehicle loan"",
+  ""reply"": ""We sincerely apologize for the distress caused by these conflicting statements and repeated billing errors regarding your totaled vehicle. We have escalated your case to our specialized team to immediately investigate the payment history and correct the credit bureau reporting."",
+  ""needs_human"": true
+}"
+7934880,Mortgage,"{
+  ""desk"": ""Mortgage"",
+  ""reply"": ""We sincerely apologize for the confusion and frustration caused by the conflicting information regarding your forbearance and relief status. Our team is reviewing your case to clarify the terms and ensure your account is handled correctly. Please allow us a short time to investigate this matter thoroughly."",
+  ""needs_human"": true
+}"
+7688537,Debt collection,"{
+  ""desk"": ""Debt collection"",
+  ""reply"": ""We sincerely apologize for the distress caused by the repeated calls and for not respecting your previous communication regarding your health situation. We are immediately reviewing our records to ensure our collection practices comply with all regulations and to address this matter with the appropriate team."",
+  ""needs_human"": true
+}"
+8084911,Debt collection,"{
+  ""desk"": ""Debt collection"",
+  ""reply"": ""We sincerely apologize for the distress caused by this billing error and the subsequent collection activity. We have escalated your case to our senior compliance team for immediate review to resolve the duplicate payment issue."",
+  ""needs_human"": true
+}"
+8479869,Bank and transfers,"{
+  ""desk"": ""Bank and transfers"",
+  ""reply"": ""We sincerely apologize for the distress caused by these unauthorized debit transactions and the subsequent claim denials. We are escalating your case to our specialized fraud team for an urgent manual review to determine if further action can be taken on your behalf."",
+  ""needs_human"": true
+}"
+7543763,Cards,"{
+  ""desk"": ""Cards"",
+  ""reply"": ""Thank you for providing the details regarding your reversed fraud purchases and the new card issuance. We have logged this information and will review the status of your case to ensure all records are accurate."",
+  ""needs_human"": false
+}"
+8221345,Debt collection,"{
+  ""desk"": ""Debt collection"",
+  ""reply"": ""We sincerely apologize for the distress caused by these calls and the lack of proper identification. We have flagged this incident for immediate review to ensure our collection practices comply with all regulations. Please allow us a moment to investigate this matter further."",
+  ""needs_human"": true
+}"
+7567009,Other lending,"{
+  ""desk"": ""Other lending"",
+  ""reply"": ""We sincerely apologize for the prolonged frustration and lack of access you have experienced over the past seven months. We are escalating your case immediately to our technical team to resolve the account lockout and email delinking issue."",
+  ""needs_human"": true
+}"
+7719489,Credit reporting,"{
+  ""desk"": ""Credit reporting"",
+  ""reply"": ""We sincerely apologize for the frustration caused by the ongoing reporting issues and acknowledge your concerns regarding FCRA compliance. Our specialized team is currently reviewing your case to ensure all items are investigated in accordance with federal regulations. We will contact you with an update as soon as possible."",
+  ""needs_human"": true
+}"
+8117647,Credit reporting,"{
+  ""desk"": ""Credit reporting"",
+  ""reply"": ""We sincerely apologize for the distress caused by these unauthorized credit activities. We have flagged your case as high priority and are immediately escalating it to our fraud investigation team for urgent review."",
+  ""needs_human"": true
+}"
+8206966,Vehicle loan,"{
+  ""desk"": ""Vehicle loan"",
+  ""reply"": ""We sincerely apologize for the distress caused by the transition to WestLake Portfolio Management and the subsequent issues with your vehicle coverage. Our team is currently reviewing the documents you provided to address the discrepancies in your contract terms and warranty status. We will follow up with you shortly with a detailed resolution plan."",
+  ""needs_human"": true
+}"
+7608540,Vehicle loan,"{
+  ""desk"": ""Vehicle loan"",
+  ""reply"": ""We sincerely apologize for the distress caused by the discrepancies in your vehicle loan agreement and the subsequent mechanical issues. We are escalating your case to our specialized team to review the contract terms and pricing details immediately."",
+  ""needs_human"": true
+}"
+7626586,Student loan,"{
+  ""desk"": ""Student loan"",
+  ""reply"": ""We sincerely apologize for the frustration caused by the incorrect payment calculation and MOHELA's lack of responsiveness. We have escalated your case to our specialist team to review the income and loan balance details with the servicer. Please allow us 2-3 business days to investigate and provide you with a resolution."",
+  ""needs_human"": true
+}"
+7948996,Mortgage,"{
+  ""desk"": ""Mortgage"",
+  ""reply"": ""We sincerely apologize for the distress caused by the recent foreclosure notice and understand the urgency of your situation. Your case has been flagged for immediate review by our senior mortgage specialists to explore all available modification options, including those for military families. Please rest assured that we are prioritizing your request to prevent displacement and will contact you with next steps shortly."",
+  ""needs_human"": true
+}"
+7819897,Student loan,"{
+  ""desk"": ""Student loan"",
+  ""reply"": ""We sincerely apologize for the distress caused by the failed payment processing and the impact on your credit report. We have escalated your case to our specialized team to investigate why your recent payments were not applied and to address the interest accrual immediately."",
+  ""needs_human"": true
+}"
+8268571,Credit reporting,"{
+  ""desk"": ""Credit reporting"",
+  ""reply"": ""We sincerely apologize for the distress caused by these unauthorized inquiries and acknowledge your report of potential fraud. Our team is reviewing your case to initiate the dispute process for the removal of these items from your credit report."",
+  ""needs_human"": true
+}"
+8403443,Credit reporting,"{
+  ""desk"": ""Credit reporting"",
+  ""reply"": ""We have received your complaint regarding potential inaccuracies and privacy concerns under the Fair Credit Reporting Act. Our team is currently reviewing the specific accounts and inquiries you listed to ensure full compliance with federal regulations."",
+  ""needs_human"": true
+}"
+7675876,Bank and transfers,"{
+  ""desk"": ""Bank and transfers"",
+  ""reply"": ""We sincerely apologize for the distress caused by the fraudulent endorsement of your checks and the conflicting information you have received. We are escalating this matter to our specialized fraud team for immediate review to assist you in resolving the reimbursement issue with Chase."",
+  ""needs_human"": true
+}"
+8360439,Cards,"{
+  ""desk"": ""Cards"",
+  ""reply"": ""We sincerely apologize for the lack of communication and the delay in updating your card address. We have escalated your case to our specialist team who will contact you within 24 hours to resolve this matter."",
+  ""needs_human"": true
+}"
+7636988,Bank and transfers,"{
+  ""desk"": ""Bank and transfers"",
+  ""reply"": ""We sincerely apologize for the distress caused by these suspicious transactions and your decision to close your account. Our team is immediately reviewing your case to investigate the unauthorized activity and assist you with any necessary next steps."",
+  ""needs_human"": true
+}"
+8418267,Student loan,"{
+  ""desk"": ""Student loan"",
+  ""reply"": ""We sincerely apologize for the significant delay and frustration caused by the inaccurate payment count on your MOHELA account. We have escalated your case to our specialized team for an urgent investigation into your PSLF eligibility and payment history. You will receive a direct update from a human agent within 24 hours."",
+  ""needs_human"": true
+}"
+8300483,Credit reporting,"{
+  ""desk"": ""Credit reporting"",
+  ""reply"": ""We sincerely apologize for the distress caused by this credit reporting error and the lack of prior communication from the merchant. Our team is reviewing your case to ensure the inaccurate late payment is addressed with the credit bureaus as quickly as possible."",
+  ""needs_human"": true
+}"
+8140998,Credit reporting,"{
+  ""desk"": ""Credit reporting"",
+  ""reply"": ""We sincerely apologize for the distress caused by these unauthorized inquiries and acknowledge your report of identity theft. We are escalating your case to our specialized fraud team for immediate investigation and will contact you shortly with the next steps."",
+  ""needs_human"": true
+}"
+7571762,Debt collection,"{
+  ""desk"": ""Debt collection"",
+  ""reply"": ""We sincerely apologize for the distress caused by this communication and acknowledge your complaint regarding the alleged harassment. We are immediately escalating this matter to our compliance team to review the account status and ensure full adherence to consumer protection laws."",
+  ""needs_human"": true
+}"
+7748629,Cards,"{
+  ""desk"": ""Cards"",
+  ""reply"": ""We sincerely apologize for the distress and confusion caused by the recent billing discrepancies and communication issues. Our team is reviewing your account details to address the disputed charges and reward balance immediately. Please allow us a moment to investigate this matter thoroughly."",
+  ""needs_human"": true
+}"
+7908337,Student loan,"{
+  ""desk"": ""Student loan"",
+  ""reply"": ""We sincerely apologize for the distress caused by your experience with your student loans and the subsequent credit transfer issues. Our team is currently reviewing your case to determine the best way to assist you with your account."",
+  ""needs_human"": true
+}"
+7571069,Student loan,"{
+  ""desk"": ""Student loan"",
+  ""reply"": ""We have received your inquiry regarding the status of your $70,000 refund and the resumption of your loan payments. Our team is currently reviewing the details provided by the Department of Education to ensure your account is updated correctly. We will follow up with you shortly with a specific timeline for your refund and payment schedule."",
+  ""needs_human"": true
+}"
+7820744,Other lending,"{
+  ""desk"": ""Other lending"",
+  ""reply"": ""We have received your detailed notice of rescission and legal citations regarding your recent transaction. Our specialized team is currently reviewing your documentation to ensure all regulatory requirements are addressed appropriately."",
+  ""needs_human"": true
+}"
+8631749,Credit reporting,"{
+  ""desk"": ""Credit reporting"",
+  ""reply"": ""We sincerely apologize for the inconvenience caused by the inaccurate information on your credit report. Our team has received your request to validate and correct these accounts in accordance with the regulations you cited, and we will begin the investigation immediately."",
+  ""needs_human"": true
+}"
