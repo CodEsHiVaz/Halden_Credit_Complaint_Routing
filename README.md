@@ -13,4 +13,4 @@ Automated complaint routing comparing a Classical Router (TF-IDF + Logistic Regr
 
 1. **Install dependencies:**
    ```bash
-   pip install pandas scikit-learn matplotlib mlflow openai google-genai\n
+   pip install pandas scikit-learn matplotlib mlflow openai google-genai
